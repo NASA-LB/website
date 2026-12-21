@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Spirit — laboratório pessoal">
+  <defs>
+    <style>
+      .title { font: 800 148px 'Arial Black', 'Helvetica Neue', Arial, sans-serif; fill: #EFEFEA; letter-spacing: -4px; }
+      .alias { font: 400 96px Georgia, 'Times New Roman', serif; fill: #B7FF4A; font-style: italic; }
+      .mono { font: 500 18px 'Courier New', Courier, monospace; fill: #B7FF4A; letter-spacing: 8px; }
+      .sub { font: 400 28px Georgia, 'Times New Roman', serif; fill: #A1A79F; }
+      .tag { font: 500 14px 'Courier New', Courier, monospace; fill: #5F6560; letter-spacing: 4px; }
+    </style>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#D7DDD2" stroke-width="0.6" opacity="0.07"/>
+    </pattern>
+    <radialGradient id="glowL" cx="0" cy="0" r="1" gradientTransform="translate(180 180) scale(520)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#B7FF4A" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#B7FF4A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowR" cx="0" cy="0" r="1" gradientTransform="translate(1020 420) scale(420)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#57D6FF" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#57D6FF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow"><feGaussianBlur stdDeviation="2.5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="630" fill="#0C0D0C"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect width="1200" height="630" fill="url(#glowL)"/>
+  <rect width="1200" height="630" fill="url(#glowR)"/>
+  <g opacity="0.55" stroke="#B7FF4A" fill="none" stroke-width="1">
+    <path d="M72 72 L72 42 L102 42"/>
+    <path d="M1128 558 L1128 588 L1098 588"/>
+  </g>
+  <g opacity="0.2" stroke="#D7DDD2" stroke-width="0.8">
+    <line x1="72" y1="315" x2="1128" y2="315"/>
+  </g>
+  <g transform="translate(96 140)">
+    <text class="mono" x="0" y="0">SPIRIT // LABORATÓRIO PESSOAL</text>
+    <text class="title" x="-6" y="150">Spirit</text>
+    <text class="sub" x="6" y="320">Projetos, jogos e experiências digitais com identidade própria.</text>
+    <text class="tag" x="0" y="438">SPIRITT.CV</text>
+  </g>
+  <g transform="translate(900 315)" stroke="#B7FF4A" fill="none">
+    <circle r="180" opacity="0.10"/>
+    <circle r="130" opacity="0.16"/>
+    <circle r="80" opacity="0.22"/>
+    <circle r="30" opacity="0.35"/>
+    <circle r="4" fill="#B7FF4A" opacity="0.9"/>
+    <line x1="-210" y1="0" x2="210" y2="0" opacity="0.18"/>
+    <line x1="0" y1="-210" x2="0" y2="210" opacity="0.18"/>
+    <line x1="-148" y1="-148" x2="148" y2="148" opacity="0.08"/>
+    <line x1="148" y1="-148" x2="-148" y2="148" opacity="0.08"/>
+    <g filter="url(#softGlow)">
+      <circle cx="80" cy="-52" r="5" fill="#B7FF4A"/>
+      <circle cx="-110" cy="70" r="3.5" fill="#57D6FF"/>
+      <circle cx="30" cy="120" r="3" fill="#B7FF4A" opacity="0.8"/>
+    </g>
+    <path d="M 80 -52 L 30 120 L -110 70" stroke="#B7FF4A" stroke-width="0.8" opacity="0.25"/>
+  </g>
+  <g fill="#B7FF4A">
+    <circle cx="860" cy="130" r="2" opacity="0.7"/>
+    <circle cx="1080" cy="210" r="1.5" opacity="0.5"/>
+    <circle cx="760" cy="500" r="2" opacity="0.4"/>
+    <circle cx="1040" cy="470" r="1.5" opacity="0.35"/>
+  </g>
+</svg>

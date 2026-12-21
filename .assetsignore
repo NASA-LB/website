@@ -1,0 +1,10 @@
+_shots/
+_test_signal.html
+_temp_todo.txt
+assets/icons/
+.git/
+.gitignore
+AGENTS.md
+README.md
+wrangler.jsonc
+.assetsignore

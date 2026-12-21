@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="Capa ARCHIVX">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#161212"/>
+      <stop offset="100%" stop-color="#0d0b0b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="65%" cy="45%" r="38%">
+      <stop offset="0%" stop-color="#ff5a5a" stop-opacity="0.20"/>
+      <stop offset="45%" stop-color="#ff5a5a" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ff5a5a" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#f0e6e3" stroke-opacity="0.035"/>
+    </pattern>
+    <style>
+      .mono{font-family:'IBM Plex Mono',ui-monospace,monospace;fill:#a89a98;font-size:14px;letter-spacing:5px}
+      .title{font-family:'Space Grotesk',Arial,sans-serif;font-weight:700;fill:#f2ecea;font-size:84px;letter-spacing:-2px}
+      .sub{font-family:'Space Grotesk',Arial,sans-serif;fill:#b8a8a5;font-size:24px}
+      .motto{font-family:Georgia,'Times New Roman',serif;font-style:italic;fill:#d8c8c5;font-size:28px}
+    </style>
+  </defs>
+  <rect width="1200" height="760" fill="url(#bg)"/>
+  <rect width="1200" height="760" fill="url(#grid)"/>
+  <ellipse cx="790" cy="380" rx="420" ry="340" fill="url(#glow)"/>
+
+  <!-- geometric shield / emblem -->
+  <g transform="translate(790 390)" fill="none">
+    <!-- outer shield -->
+    <path d="M0 -245 L190 -165 L190 30 C190 150 105 225 0 280 C-105 225 -190 150 -190 30 L-190 -165 Z" stroke="#f0e6e3" stroke-opacity="0.12" stroke-width="1.5"/>
+    <path d="M0 -210 L160 -140 L160 28 C160 132 88 198 0 245 C-88 198 -160 132 -160 28 L-160 -140 Z" stroke="#ff5a5a" stroke-opacity="0.35" stroke-width="1.5"/>
+    <path d="M0 -175 L130 -114 L130 26 C130 115 72 170 0 210 C-72 170 -130 115 -130 26 L-130 -114 Z" stroke="#f0e6e3" stroke-opacity="0.08"/>
+
+    <!-- inner A/X mark -->
+    <g stroke="#f2ecea" stroke-width="8" stroke-linecap="square">
+      <path d="M-72 90 L0 -95 L72 90" stroke-opacity="0.9"/>
+      <path d="M-42 30 L42 30" stroke-opacity="0.9"/>
+      <!-- X overlay -->
+      <path d="M-55 -70 L70 100" stroke="#ff5a5a" stroke-opacity="0.75" stroke-width="5"/>
+      <path d="M55 -70 L-70 100" stroke="#ff5a5a" stroke-opacity="0.75" stroke-width="5"/>
+    </g>
+
+    <!-- core diamond -->
+    <path d="M0 -18 L18 0 L0 18 L-18 0 Z" fill="#ff5a5a" fill-opacity="0.85"/>
+    <path d="M0 -8 L8 0 L0 8 L-8 0 Z" fill="#f2ecea"/>
+
+    <!-- corner marks -->
+    <g stroke="#ff5a5a" stroke-opacity="0.55" stroke-width="1.5">
+      <path d="M-230 -220h40M-230 -220v40"/>
+      <path d="M230 -220h-40M230 -220v40"/>
+      <path d="M-230 260h40M-230 260v-40"/>
+      <path d="M230 260h-40M230 260v-40"/>
+    </g>
+
+    <!-- side ticks -->
+    <g stroke="#f0e6e3" stroke-opacity="0.2" stroke-width="1">
+      <line x1="-260" y1="-80" x2="-240" y2="-80"/>
+      <line x1="-260" y1="0" x2="-235" y2="0"/>
+      <line x1="-260" y1="80" x2="-240" y2="80"/>
+      <line x1="260" y1="-80" x2="240" y2="-80"/>
+      <line x1="260" y1="0" x2="235" y2="0"/>
+      <line x1="260" y1="80" x2="240" y2="80"/>
+    </g>
+  </g>
+
+  <!-- horizontal red line accent -->
+  <rect x="72" y="520" width="220" height="2" fill="#ff5a5a" fill-opacity="0.7"/>
+  <text class="motto" x="72" y="568">"Mais que um clã, uma família.</text>
+  <text class="motto" x="72" y="606">Juntos sempre."</text>
+
+  <!-- labels -->
+  <g transform="translate(72 96)">
+    <text class="mono">PROJETO / COMUNIDADE</text>
+    <text class="title" x="-3" y="86">ARCHIVX</text>
+    <text class="sub" x="0" y="132">Uma comunidade com identidade própria.</text>
+  </g>
+  <g transform="translate(72 700)">
+    <rect x="0" y="-14" width="10" height="10" rx="2" fill="#ff7a6a"/>
+    <text class="mono" x="22" y="-4" style="letter-spacing:3px;fill:#d2b8b4">COMUNIDADE</text>
+  </g>
+</svg>

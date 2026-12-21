@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="Capa KAEL ARCHIVX BOT">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#181512"/>
+      <stop offset="100%" stop-color="#0e0c0a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="66%" cy="46%" r="34%">
+      <stop offset="0%" stop-color="#ffb86a" stop-opacity="0.30"/>
+      <stop offset="40%" stop-color="#ff8a4a" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#ff8a4a" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#eadcc8" stroke-opacity="0.04"/>
+    </pattern>
+    <style>
+      .mono{font-family:'IBM Plex Mono',ui-monospace,monospace;fill:#a79a8a;font-size:14px;letter-spacing:5px}
+      .title{font-family:'Space Grotesk',Arial,sans-serif;font-weight:700;fill:#f3eee8;font-size:76px;letter-spacing:-2px}
+      .sub{font-family:'Space Grotesk',Arial,sans-serif;fill:#b8aa9a;font-size:24px}
+    </style>
+  </defs>
+  <rect width="1200" height="760" fill="url(#bg)"/>
+  <rect width="1200" height="760" fill="url(#grid)"/>
+  <ellipse cx="800" cy="385" rx="400" ry="320" fill="url(#glow)"/>
+
+  <!-- circuit traces -->
+  <g fill="none" stroke="#ffb86a" stroke-width="1.5">
+    <path d="M520 220 h90 l30 30 h80" stroke-opacity="0.18"/>
+    <path d="M1080 260 h-90 l-30 30 h-70" stroke-opacity="0.18"/>
+    <path d="M560 560 h110 l40 -40 h70" stroke-opacity="0.16"/>
+    <path d="M1040 560 h-80 l-40 -40 h-90" stroke-opacity="0.16"/>
+    <path d="M800 120 v70 l-50 50" stroke-opacity="0.14"/>
+    <path d="M800 650 v-80 l50 -50" stroke-opacity="0.14"/>
+    <circle cx="520" cy="220" r="4" fill="#ffb86a" fill-opacity="0.35"/>
+    <circle cx="1080" cy="260" r="4" fill="#ffb86a" fill-opacity="0.35"/>
+    <circle cx="560" cy="560" r="4" fill="#ffb86a" fill-opacity="0.3"/>
+    <circle cx="1040" cy="560" r="4" fill="#ffb86a" fill-opacity="0.3"/>
+    <circle cx="800" cy="120" r="4" fill="#ffb86a" fill-opacity="0.25"/>
+    <circle cx="800" cy="650" r="4" fill="#ffb86a" fill-opacity="0.25"/>
+  </g>
+
+  <!-- bot core -->
+  <g transform="translate(800 390)">
+    <!-- outer hex -->
+    <polygon points="0,-210 182,-105 182,105 0,210 -182,105 -182,-105" stroke="#eadcc8" stroke-opacity="0.09" fill="none" stroke-width="1.5"/>
+    <polygon points="0,-170 147,-85 147,85 0,170 -147,85 -147,-85" stroke="#ffb86a" stroke-opacity="0.28" fill="#141210" fill-opacity="0.5" stroke-width="1.5"/>
+    <polygon points="0,-130 113,-65 113,65 0,130 -113,65 -113,-65" stroke="#eadcc8" stroke-opacity="0.08" fill="none"/>
+
+    <!-- inner plates -->
+    <path d="M-92 -52 L-92 -92 L-52 -115 L0 -92 L0 -52 L-52 -30 Z" fill="#1d1916" stroke="#ffb86a" stroke-opacity="0.18"/>
+    <path d="M92 -52 L92 -92 L52 -115 L0 -92 L0 -52 L52 -30 Z" fill="#1d1916" stroke="#ffb86a" stroke-opacity="0.18"/>
+    <path d="M-92 52 L-92 92 L-52 115 L0 92 L0 52 L-52 30 Z" fill="#1d1916" stroke="#ffb86a" stroke-opacity="0.18"/>
+    <path d="M92 52 L92 92 L52 115 L0 92 L0 52 L52 30 Z" fill="#1d1916" stroke="#ffb86a" stroke-opacity="0.18"/>
+
+    <!-- eye / core -->
+    <circle r="68" fill="#110f0d" stroke="#ffb86a" stroke-opacity="0.4" stroke-width="1.5"/>
+    <circle r="54" fill="none" stroke="#ffb86a" stroke-opacity="0.12"/>
+    <circle r="40" fill="none" stroke="#ffb86a" stroke-opacity="0.2" stroke-dasharray="6 8"/>
+    <ellipse rx="34" ry="22" fill="#1a1410" stroke="#ffb86a" stroke-opacity="0.5" stroke-width="1.5"/>
+    <ellipse rx="18" ry="18" fill="#ffb86a" fill-opacity="0.9"/>
+    <ellipse rx="10" ry="10" fill="#fff3de"/>
+    <circle cx="-6" cy="-6" r="3.5" fill="#fff" fill-opacity="0.8"/>
+
+    <!-- scan line -->
+    <line x1="-60" y1="0" x2="60" y2="0" stroke="#ffb86a" stroke-opacity="0.15"/>
+    <line x1="0" y1="-60" x2="0" y2="60" stroke="#ffb86a" stroke-opacity="0.15"/>
+
+    <!-- node connectors -->
+    <g fill="#ffb86a">
+      <circle cx="0" cy="-170" r="4" fill-opacity="0.7"/>
+      <circle cx="147" cy="-85" r="4" fill-opacity="0.45"/>
+      <circle cx="147" cy="85" r="4" fill-opacity="0.45"/>
+      <circle cx="0" cy="170" r="4" fill-opacity="0.7"/>
+      <circle cx="-147" cy="85" r="4" fill-opacity="0.45"/>
+      <circle cx="-147" cy="-85" r="4" fill-opacity="0.45"/>
+    </g>
+    <!-- small labels -->
+    <g font-family="'IBM Plex Mono',ui-monospace,monospace" font-size="10" fill="#ffb86a" fill-opacity="0.45" letter-spacing="3">
+      <text x="-18" y="-188">CORE</text>
+      <text x="156" y="-80">SIG</text>
+      <text x="156" y="96">OUT</text>
+      <text x="-186" y="96">NET</text>
+      <text x="-186" y="-80">IN</text>
+    </g>
+  </g>
+
+  <!-- status panel -->
+  <g transform="translate(950 170)" font-family="'IBM Plex Mono',ui-monospace,monospace" font-size="11" fill="#ffb86a" letter-spacing="2">
+    <rect x="0" y="0" width="170" height="84" fill="#141210" fill-opacity="0.7" stroke="#ffb86a" stroke-opacity="0.2"/>
+    <text x="14" y="26" fill-opacity="0.55">BOT: KAEL</text>
+    <text x="14" y="46" fill-opacity="0.55">MODE: ARCHIVX</text>
+    <text x="14" y="66" fill-opacity="0.75">STATUS: ACTIVE</text>
+    <circle cx="148" cy="60" r="3" fill="#ffb86a" fill-opacity="0.9"/>
+  </g>
+
+  <!-- labels -->
+  <g transform="translate(72 96)">
+    <text class="mono">PROJETO / BOT</text>
+    <text class="title" x="-3" y="82">KAEL</text>
+    <text class="sub" x="0" y="128">Assistente virtual com identidade para a ARCHIVX.</text>
+  </g>
+  <g transform="translate(72 700)">
+    <rect x="0" y="-14" width="10" height="10" rx="2" fill="#ffb86a"/>
+    <text class="mono" x="22" y="-4" style="letter-spacing:3px;fill:#d8c4a8">PROJETO EXPERIMENTAL</text>
+  </g>
+</svg>

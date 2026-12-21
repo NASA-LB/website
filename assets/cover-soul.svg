@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="Capa SOUL RESONANCE">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#0c1418"/>
+      <stop offset="100%" stop-color="#080c10"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="62%" cy="48%" r="35%">
+      <stop offset="0%" stop-color="#79f2d6" stop-opacity="0.35"/>
+      <stop offset="40%" stop-color="#4cc9f0" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#4cc9f0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="62%" cy="48%" r="18%">
+      <stop offset="0%" stop-color="#d7fff7" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#79f2d6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#a8d8e8" stroke-opacity="0.04"/>
+    </pattern>
+    <filter id="soft" x="-10%" y="-10%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="2"/>
+    </filter>
+    <style>
+      .mono{font-family:'IBM Plex Mono',ui-monospace,monospace;fill:#89a3ad;font-size:14px;letter-spacing:5px}
+      .title{font-family:'Space Grotesk',Arial,sans-serif;font-weight:700;fill:#eef7f8;font-size:74px;letter-spacing:-2px}
+      .sub{font-family:'Space Grotesk',Arial,sans-serif;fill:#9bb4bf;font-size:24px}
+    </style>
+  </defs>
+  <rect width="1200" height="760" fill="url(#bg)"/>
+  <rect width="1200" height="760" fill="url(#grid)"/>
+  <ellipse cx="744" cy="400" rx="420" ry="340" fill="url(#glowA)"/>
+  <ellipse cx="744" cy="400" rx="140" ry="120" fill="url(#glowB)"/>
+
+  <!-- resonance rings -->
+  <g transform="translate(744 405)" fill="none">
+    <ellipse rx="320" ry="250" stroke="#79f2d6" stroke-opacity="0.07"/>
+    <ellipse rx="255" ry="198" stroke="#79f2d6" stroke-opacity="0.10"/>
+    <ellipse rx="190" ry="148" stroke="#79f2d6" stroke-opacity="0.14"/>
+    <ellipse rx="130" ry="101" stroke="#79f2d6" stroke-opacity="0.20"/>
+    <ellipse rx="78" ry="60" stroke="#79f2d6" stroke-opacity="0.34" stroke-width="1.5"/>
+    <ellipse rx="38" ry="30" stroke="#d7fff7" stroke-opacity="0.55" stroke-width="1.5"/>
+    <!-- waveform arcs -->
+    <path d="M-320 0 C-280 -30 -240 30 -200 0 C-160 -30 -120 30 -80 0" stroke="#79f2d6" stroke-opacity="0.18" stroke-width="1.5"/>
+    <path d="M80 0 C120 -30 160 30 200 0 C240 -30 280 30 320 0" stroke="#79f2d6" stroke-opacity="0.18" stroke-width="1.5"/>
+    <path d="M-255 0 C-220 -55 -185 55 -150 0 C-115 -55 -80 55 -45 0" stroke="#4cc9f0" stroke-opacity="0.22" stroke-width="1.5"/>
+    <path d="M45 0 C80 -55 115 55 150 0 C185 -55 220 55 255 0" stroke="#4cc9f0" stroke-opacity="0.22" stroke-width="1.5"/>
+    <path d="M-130 0 C-108 -70 -86 70 -64 0 C-42 -70 -20 70 0 0 C20 -70 42 70 64 0 C86 -70 108 70 130 0" stroke="#79f2d6" stroke-opacity="0.5" stroke-width="2"/>
+  </g>
+
+  <!-- core / soul node -->
+  <g transform="translate(744 405)">
+    <circle r="54" fill="#0e1a1d" stroke="#79f2d6" stroke-opacity="0.3" stroke-width="1.5"/>
+    <circle r="42" fill="none" stroke="#79f2d6" stroke-opacity="0.12"/>
+    <circle r="16" fill="#79f2d6" fill-opacity="0.9"/>
+    <circle r="8" fill="#eafffb"/>
+    <circle r="30" fill="none" stroke="#79f2d6" stroke-opacity="0.25" stroke-dasharray="4 10"/>
+    <!-- orbit dots -->
+    <circle cx="0" cy="-92" r="4" fill="#79f2d6" fill-opacity="0.9"/>
+    <circle cx="80" cy="46" r="3" fill="#4cc9f0" fill-opacity="0.8"/>
+    <circle cx="-72" cy="58" r="3" fill="#4cc9f0" fill-opacity="0.7"/>
+    <circle cx="150" cy="-40" r="2.5" fill="#eceae3" fill-opacity="0.5"/>
+    <circle cx="-165" cy="-20" r="2.5" fill="#eceae3" fill-opacity="0.45"/>
+    <circle cx="-30" cy="170" r="2.5" fill="#eceae3" fill-opacity="0.35"/>
+  </g>
+
+  <!-- abstract "head/profile" suggestion -->
+  <g transform="translate(744 405)" fill="none" stroke="#79f2d6" stroke-width="1.2">
+    <path d="M-92 -120 C-100 -170 -60 -210 0 -215 C60 -210 100 -170 92 -120 C120 -100 130 -40 115 10 C100 70 55 105 0 112 C-55 105 -100 70 -115 10 C-130 -40 -120 -100 -92 -120 Z" stroke-opacity="0.10"/>
+    <path d="M-72 -100 C-78 -140 -48 -170 0 -174 C48 -170 78 -140 72 -100 C96 -84 104 -35 92 8 C80 55 44 84 0 90 C-44 84 -80 55 -92 8 C-104 -35 -96 -84 -72 -100 Z" stroke-opacity="0.06"/>
+  </g>
+
+  <!-- HUD fragments -->
+  <g font-family="'IBM Plex Mono',ui-monospace,monospace" font-size="11" fill="#79f2d6" fill-opacity="0.45" letter-spacing="3">
+    <text x="980" y="250">VOICE: READY</text>
+    <text x="980" y="272">STATE: LISTENING</text>
+    <text x="980" y="294">SYNC: 98.2%</text>
+  </g>
+  <g stroke="#79f2d6" stroke-opacity="0.18" fill="none">
+    <path d="M960 236h160M960 236v72"/>
+    <circle cx="960" cy="236" r="2" fill="#79f2d6" fill-opacity="0.5"/>
+  </g>
+
+  <!-- labels -->
+  <g transform="translate(72 96)">
+    <text class="mono">PROJETO / IA</text>
+    <text class="title" x="-3" y="82">SOUL RESONANCE</text>
+    <text class="sub" x="0" y="128">Assistente pessoal com voz, presença e personalidade.</text>
+  </g>
+  <g transform="translate(72 700)">
+    <rect x="0" y="-14" width="10" height="10" rx="2" fill="#79f2d6"/>
+    <text class="mono" x="22" y="-4" style="letter-spacing:3px;fill:#9cc8c8">EM DESENVOLVIMENTO</text>
+  </g>
+</svg>
