@@ -55,14 +55,15 @@
 
 ## Publicação (21/12/2026)
 - **Aprovado visualmente pelo dono e publicado.** Commit `b35a99a` em `main` (`https://github.com/NASA-LB/website`), push realizado às 04:32 UTC de 21/12/2026.
-- Cloudflare Workers Builds detectou o push e implantou a versão `df217543` (status Pronto, build de 38 s, 100% do tráfego). URL pública atual: `https://website.eduardogaldinode.workers.dev/` (HTTPS 200, 0 erros de console/requisições, 0 overflow; testado em desktop e mobile).
+- Cloudflare Workers Builds detectou o push e implantou a versão `df217543` (status Pronto, build de 38 s, 100% do tráfego). Endereço principal: **`https://spiritt.cv/`** (URL do Worker: `https://website.eduardogaldinode.workers.dev/`).
 - `wrangler.jsonc` validado com `wrangler deploy --dry-run` (sem credenciais locais; o deploy é feito pela integração Git da Cloudflare).
-- Domínio `spiritt.cv`: zona na Cloudflare (NS `fiona`/`morgan.ns.cloudflare.com`, plano free), mas **sem domínio personalizado/rota no Worker**. Diagnóstico somente leitura (nenhum registro DNS alterado):
-  - apex `spiritt.cv` sem registro A/AAAA/CNAME → não resolve.
-  - `www.spiritt.cv` com 4 registros A/AAAA (104.21.46.152, 172.67.140.94, 2606:4700:3034::6815:2e98, 2606:4700:3034::ac43:8c5e) com proxy ligado → Cloudflare Error 1000 "DNS points to prohibited IP" (HTTP 403).
-  - `_discord.spiritt.cv` TXT de verificação do Discord (preservar).
-  - `spiri7.net` não resolve (sem NS/A).
-- Para publicar em `https://spiritt.cv`: aguardando autorização do dono para remover os 4 registros A/AAAA incorretos de `www` e adicionar `spiritt.cv` e `www.spiritt.cv` como domínios personalizados do Worker `website` (a Cloudflare cria os registros e o certificado automaticamente).
+- **Domínio `spiritt.cv` conectado (autorizado pelo dono em 21/12/2026):**
+  - Removidos os 4 registros A/AAAA incorretos de `www.spiritt.cv` (causavam Cloudflare Error 1000).
+  - `spiritt.cv` e `www.spiritt.cv` adicionados como domínios personalizados do Worker `website` (a Cloudflare criou os registros Worker `website` com proxy).
+  - Registro TXT `_discord.spiritt.cv` (`dh=...`) preservado. Nenhum outro registro alterado; `spiri7.net` não foi tocado.
+  - Duas regras de redirecionamento 301 (Redirecionamentos Únicos, 2 de 10 do plano free): `https://www.spiritt.cv/*` → `https://spiritt.cv/${1}` e `http://www.spiritt.cv/*` → `https://spiritt.cv/${1}`, preservando caminho e query string.
+  - Validado: `https://spiritt.cv/` responde 200; `https://www.spiritt.cv/...` e `http://www.spiritt.cv/...` respondem 301 para `https://spiritt.cv/...`; certificado Google Trust Services `CN=spiritt.cv` com SAN `spiritt.cv`, `www.spiritt.cv`, `*.www.spiritt.cv` (válido até 19/02/2027); 0 erros de console/requisições em desktop e mobile no domínio próprio; assets e SINAL_01 funcionando.
+  - Observação: `http://spiritt.cv/` ainda responde 200 direto (sem forçar HTTPS); opcional habilitar "Always Use HTTPS" na zona se desejado.
 
 ## Estado atual (21/12/2026)
 Correções aplicadas, commitadas e publicadas:
@@ -89,9 +90,9 @@ Correções aplicadas, commitadas e publicadas:
 - Capturas: `_shots/diag/final-*.png`, `v2-*.png`, `sec-*.png`, `dialog-*.png`.
 
 ## Pendências / limitações
-- **Domínio `spiritt.cv` fora do ar** até autorização para corrigir o DNS/domínio personalizado (detalhes na seção Publicação). Nada foi alterado no DNS.
 - `spiri7.net` não resolve e não há zona configurada; não foi tocado.
 - CLA: não há card, textos ou assets no site; a regra de cor (azul) fica registrada para quando o dono fornecer conteúdo.
-- `og-cover.png` já está correto (Spirit, sem "IA" nem monograma "N"); as URLs canônicas/OG ainda apontam para `https://spiritt.cv/` (passam a valer quando o domínio for conectado).
+- `og-cover.png` já está correto (Spirit, sem "IA" nem monograma "N"); as URLs canônicas/OG apontam para `https://spiritt.cv/` e agora correspondem ao endereço ativo.
 - `_test_signal.html` e `_temp_todo.txt` continuam na pasta local, fora do deploy e do Git; remover só com autorização.
-- Validação da versão publicada: capturas `_shots/diag/pub-*.png`.
+- Validação da versão publicada: capturas `_shots/diag/pub-*.png` (workers.dev) e `_shots/diag/dom-*.png` (spiritt.cv).
+- Opcional: ativar "Always Use HTTPS" na zona `spiritt.cv` para redirecionar também `http://spiritt.cv/` para HTTPS (hoje o apex responde 200 em HTTP e HTTPS; `www` já redireciona para HTTPS no apex).
